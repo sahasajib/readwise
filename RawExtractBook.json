@@ -1,0 +1,107 @@
+{
+  "ASIN": "B08GO12345",
+  "Title": "Mastering Go Programming",
+  "Authors": "Sajib Saha, John Doe",
+  "Highlights": [
+    {
+      "Text": "Go is statically typed and compiled for performance.",
+      "Location": {"URL": "loc_1"},
+      "Note": "Basic concept"
+    },
+    {
+      "Text": "Goroutines are lightweight threads managed by the Go runtime.",
+      "Location": {"URL": "loc_5"},
+      "Note": "Concurrency"
+    },
+    {
+      "Text": "Channels are used for communication between goroutines.",
+      "Location": {"URL": "loc_10"},
+      "Note": ""
+    },
+    {
+      "Text": "The Go standard library is rich and highly optimized.",
+      "Location": {"URL": "loc_15"},
+      "Note": "Library reference"
+    },
+    {
+      "Text": "Error handling in Go is explicit using multiple return values.",
+      "Location": {"URL": "loc_20"},
+      "Note": "Best practice"
+    },
+    {
+      "Text": "Structs are custom data types that group fields together.",
+      "Location": {"URL": "loc_25"},
+      "Note": ""
+    },
+    {
+      "Text": "Interfaces define behavior without specifying data.",
+      "Location": {"URL": "loc_30"},
+      "Note": "Polymorphism"
+    },
+    {
+      "Text": "The 'defer' keyword schedules a function call to run later.",
+      "Location": {"URL": "loc_35"},
+      "Note": ""
+    },
+    {
+      "Text": "Packages help organize Go code into modular units.",
+      "Location": {"URL": "loc_40"},
+      "Note": ""
+    },
+    {
+      "Text": "Go modules manage dependencies efficiently.",
+      "Location": {"URL": "loc_45"},
+      "Note": "Dependency management"
+    },
+    {
+      "Text": "JSON encoding/decoding is built-in via the 'encoding/json' package.",
+      "Location": {"URL": "loc_50"},
+      "Note": ""
+    },
+    {
+      "Text": "Testing is simple in Go using the 'testing' package.",
+      "Location": {"URL": "loc_55"},
+      "Note": ""
+    },
+    {
+      "Text": "Concurrency patterns like worker pools improve performance.",
+      "Location": {"URL": "loc_60"},
+      "Note": ""
+    },
+    {
+      "Text": "Memory management is handled automatically by Go's garbage collector.",
+      "Location": {"URL": "loc_65"},
+      "Note": ""
+    },
+    {
+      "Text": "Pointers allow direct manipulation of memory addresses.",
+      "Location": {"URL": "loc_70"},
+      "Note": "Important"
+    },
+    {
+      "Text": "Slices are flexible, dynamically-sized sequences of elements.",
+      "Location": {"URL": "loc_75"},
+      "Note": ""
+    },
+    {
+      "Text": "Maps store key-value pairs for fast lookups.",
+      "Location": {"URL": "loc_80"},
+      "Note": ""
+    },
+    {
+      "Text": "The 'select' statement allows waiting on multiple channel operations.",
+      "Location": {"URL": "loc_85"},
+      "Note": ""
+    },
+    {
+      "Text": "Context is used for cancellation and deadlines in goroutines.",
+      "Location": {"URL": "loc_90"},
+      "Note": "Advanced concept"
+    },
+    {
+      "Text": "Interfaces and embedding enable composition over inheritance.",
+      "Location": {"URL": "loc_95"},
+      "Note": ""
+    }
+  ]
+}
